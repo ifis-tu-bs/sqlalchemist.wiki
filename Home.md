@@ -26,3 +26,18 @@ Files:
  - Index
  - app.js
  - view HomeWork
+
+gesetzte Ziele:
+ - Grafiken ins HTML übersetzen 
+ - Tutorial bearbeiten
+ - Homeworkmode implementieren
+ - Soundbug
+ - Game-Balancing
+ - Maulsystem überarbeiten
+ - Doku schreiben
+ - TaskScreen überarbeiten
+ - altes TP überarbeiten und XML raus
+ - AdminTool Bugfixes
+ - THE BIG TEST!
+ - dynamisches laden der Maps
+ - Statements
