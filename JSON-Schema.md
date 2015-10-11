@@ -7,12 +7,18 @@
 
 
 ### TaskSet
-| Name                     | Type                    | Description|
-|--------------------------|-------------------------|------------|
-| ```id```                 | ```int```               |            |
-| ```tableDefinitions```   | [TableDefinition](TableDefinition) |            |
-| ```relationsFormatted``` | ```String```            |            |
-
+| Name                     | Type                                                     | Description|
+|--------------------------|----------------------------------------------------------|------------|
+| ```id```                 | ```int```                                                |            |
+| ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinition) |            |
+| ```relationsFormatted``` | ```String```                                             |            |
+| ```tasks```              | [```Task```](#user-content-task)                         |            |
+| ```creator```            | [```Profile```](#user-content-creator)                   |            |
+| ```isHomework```         | ```String```                                             |            |
+| ```rating```             | [```Rating```](#user-content-rating)                     |            |
+| ```comments```           | [```Comment[]```](#user-content-comment)                 |            |
+| ```created_at```         | ```String```                                             |            |
+| ```updated_at```         | ```String```                                             |            |
 Example:  
 ```json
 TaskSet: { 
