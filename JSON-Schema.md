@@ -1,19 +1,96 @@
+### Column
+| Name                     | Type                                                     | Description|
+|--------------------------|----------------------------------------------------------|------------|
+| ```id```                 | ```Number ```                                            |            |
+| ```columnName```         | ```String```                                             |            |
+| ```data_type```          | ```String```                                             |            |
+| ```primaryKey```         | ```Boolean```                                            |            | 
+| ```notNull```            | ```Boolean```                                            |            | 
+| ```datagenSet```         | ```Number```                                             |            | 
+Example:
+```json
+Columns:
+{
+  "id":         12,
+  "columnName": "FirstName",
+  "data_type":  "Varchar(255)",
+  "primaryKey": false,
+  "notNull":    true,
+  "datagenSet": 1
+}
+```
+
 ### TableDefinition
-| Name                     | Type                    | Description|
-|--------------------------|-------------------------|------------|
-| ```id```                 | ```int```               |            |
-| ```tableDefinitions```   | ```TableDefinition[]``` |            |
-| ```relationsFormatted``` | ```String```            |            |
+| Name                     | Type                                                     | Description|
+|--------------------------|----------------------------------------------------------|------------|
+| ```id```                 | ```Number ```                                            |            |
+| ```tableName```          | ```String```                                             |            |
+| ```columns```            | [```Columns[]```](#user-content-column)                 |            |
+| ```extension```          | ```String```                                             |            | 
+Example:
+```json
+TableDefinition:
+{
+  "id":         13,
+  "tableName":  "User",
+  "columns":    [ 
+    {
+        "id":         12,
+        "columnName": "FirstName",
+        "data_type":  "Varchar(255)",
+        "primaryKey": false,
+        "notNull":    true,
+        "datagenSet": 1
+    }
+  ],
+  "extension":  "INSERT INTO User(FirstName) Values ('Kéqz');"
+}
+```
+### Task
+| Name                     | Type                                                     | Description|
+|--------------------------|----------------------------------------------------------|------------|
+| ```id```                 | ```Number ```                                            |            |
+| ```taskSet```            | ```Number ```                                            |            |
+| ```relationsFormatted``` | ```String```                                             |            |
+| ```taskText```           | ```String```                                             |            |
+| ```refStatement```       | ```String```                                             |            |
+| ```evalstrategy```       | ```Number```                                             |[SET, LIST] |
+| ```points```             | ```Number```                                             |            |
+| ```requiredterm```       | ```Number```                                             |[WITH, AS, SELECT, FROM, JOIN, ON, WHERE, GROUP BY, HAVING, ORDER BY, COUNT, SUM, LEFT OUTER JOIN, RIGHT OUTER JOIN, AVG, MAX, MIN] |
+| ```creator```            | [```Profile```](#user-content-profile)                   |            |
+| ```rating```             | [```Rating```](#user-content-rating)                     |            |
+| ```comments```           | [```Comment[]```](#user-content-comment)                 |            |
+| ```created_at```         | ```String```                                             |            |
+| ```updated_at```         | ```String```                                             |            |
 
+Example:  
+```json
+Task:
+{
+  "id":                 2,
+  "taskSet":            1,
+  "relationsFormatted": "User(FirstName : String)",
+  "taskText":           "Find all user",
+  "refStatement":       "SELECT * FROM User",
+  "evalstrategy":       Number,
+  "points":             1,
+  "requiredterm":       Number,
+  "creator":            Profile,
+  "rating":             Rating,
+  "comments":           Comment[],
+  "created_at":         Date,
+  "updated_at":         Date
+}
 
+```
 ### TaskSet
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
-| ```id```                 | ```int```                                                |            |
+| ```id```                 | ```Number```                                             |            |
 | ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinition) |            |
 | ```relationsFormatted``` | ```String```                                             |            |
 | ```tasks```              | [```Task```](#user-content-task)                         |            |
-| ```creator```            | [```Profile```](#user-content-creator)                   |            |
+| ```creator```            | [```Profile```](#user-content-profile)                   |            |
 | ```isHomework```         | ```String```                                             |            |
 | ```rating```             | [```Rating```](#user-content-rating)                     |            |
 | ```comments```           | [```Comment[]```](#user-content-comment)                 |            |
@@ -22,98 +99,31 @@
 Example:  
 ```json
 TaskSet: { 
-  "id":                 long,
-  "tableDefinitions":   TableDefinition[],
-  "relationsFormatted": String,
+  "id":                 1,
+  "tableDefinitions":  [
+    {
+      "id":         13,
+      "tableName":  "User",
+      "columns":    [ 
+        {
+          "id":         12,
+          "columnName": "FirstName",
+          "data_type":  "Varchar(255)",
+          "primaryKey": false,
+          "notNull":    true,
+          "datagenSet": 1
+        }
+      ],
+      "extension":  "INSERT INTO User(FirstName) Values ('Kéqz');"
+    }
+  ],
+  "relationsFormatted": "User(FirstName : String)",
   "tasks":              Task[],
   "creator":            Profile,
-  "isHomework":         boolean,
+  "isHomework":         false,
   "rating":             Rating,
   "comments":           Comment[],
   "created_at":         Date,
   "updated_at":         Date
 }
 ```
-
-Columns:
-{
-  id:         long,
-  columnName: String,
-  data_type:  String,
-  primaryKey: boolean,
-  notNull:    boolean,
-  datagenSet: int
-}
-
-TableDefinition:
-{
-  id:         long,
-  tableName:  String,
-  columns:    Columns[],
-  extension:  String,
-}
-
-Task:
-{
-  id:                 long,
-  taskSet:            long,
-  relationsFormatted: String,
-  taskText:           String,
-  refStatement:       String,
-  evalstrategy:       [SET, LIST],
-  points:             int,
-  requiredterm:       [WITH | AS | SELECT | FROM | JOIN | ON | WHERE | GROUP BY | HAVING | ORDER BY | COUNT | SUM | LEFT OUTER JOIN | RIGHT OUTER JOIN | AVG | MAX | MIN],
-  creator:            Profile,
-  comments:           Comment[],
-  rating              Rating,
-  created_at:         Date,
-  updated_at:         Date
-}
-
-
-
-Example:
-{
-  schema: {
-    relation: [
-      {
-        intension: {
-          TableName: "Recipe",
-          Columns:  [
-            {
-              ColumnName: "name"
-              Type:       "VARCHAR(100)"
-              PrimaryKey: true
-              NotNull:    true
-              datagenSet: RecepieName
-            },
-            {
-              ColumnName: "complexity"
-              Type:       "INTEGER"
-              PrimaryKey: false
-              NotNull:    false
-              datagenSet: numberTo10
-            }
-          ]
-        }
-        extension: [
-          "INSERT INTO Recipe(name, complexity) VALUES ("Dizzyness", 1);"
-        ]
-      }
-    ]
-  }
-  tasks: [
-    {
-      TaskText: "All Recipes Names as 'RecipeName' with an complexity with 3 or higher"
-      RefStatemnt: "Select name AS RecipeName FROM Recipe WHERE complexity >= 3"
-      evalstrategy: SET ?????
-      points: 1
-      requiredterm: [
-        SELECT,
-        AS,
-        WHERE
-      ]
-      isHomework: true 
-    }
-  ]
-}
