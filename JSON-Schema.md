@@ -7,8 +7,8 @@
 | ```primaryKey```         | ```Boolean```                                            |            | 
 | ```foreignKey```         | [```Columns[]```](#user-content-column)                  |            |
 | ```notNull```            | ```Boolean```                                            |            | 
-
 | ```datagenSet```         | ```Number```                                             |            | 
+
 Example:
 ```json
 Columns:
