@@ -82,8 +82,8 @@ Task:
   "creator":            Profile,
   "rating":             Rating,
   "comments":           Comment[],
-  "created_at":         Date,
-  "updated_at":         Date
+  "created_at":         "Mon Oct 12 06:18:37 CEST 2015",
+  "updated_at":         "Mon Oct 12 06:18:37 CEST 2015"
 }
 
 ```
@@ -128,7 +128,7 @@ TaskSet: {
   "isHomework":         false,
   "rating":             Rating,
   "comments":           Comment[],
-  "created_at":         Date,
-  "updated_at":         Date
+  "created_at":         "Mon Oct 12 06:18:37 CEST 2015",
+  "updated_at":         "Mon Oct 12 06:18:37 CEST 2015"
 }
 ```
