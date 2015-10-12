@@ -18,7 +18,7 @@ Columns:
   "data_type":  "Varchar(255)",
   "primaryKey": false,
   "notNull":    true,
-  "foreignKey"; null,
+  "foreignKey": null,
   "datagenSet": 1
 }
 ```
