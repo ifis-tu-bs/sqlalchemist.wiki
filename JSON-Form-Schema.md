@@ -83,22 +83,22 @@ Task:
 
 ```
 ### TaskSet.Form
-| Name                     | Type                                                     | Description|
-|--------------------------|----------------------------------------------------------|------------|
-| ```tableDefinitions```   | [```TableDefinition.Form[]```](#user-content-tabledefinitionform) |            |
-| ```foreignKeys```        | [```ForeignKey.Form[]```](#user-content-foreignkeyform)           |            |
-| ```tasks```              | [```Task.Form```](#user-content-taskform)                         |            |
-| ```isHomework```         | ```String```                                             |            |
+| Name                  | Type                                                              | Description|
+|-----------------------|-------------------------------------------------------------------|------------|
+| ```taskSetName```     | ```String```                                                      |            |
+| ```tableDefinitions```| [```TableDefinition.Form[]```](#user-content-tabledefinitionform) |            |
+| ```foreignKeys```     | [```ForeignKey.Form[]```](#user-content-foreignkeyform)           |            |
+| ```tasks```           | [```Task.Form```](#user-content-taskform)                         |            |
+| ```isHomework```      | ```String```                                                      |            |
 Example:  
 ```json
-TaskSet: { 
+TaskSet: {
+  "taskSetName": "yeah namen", 
   "tableDefinitions":  [
     {
-      "id":         13,
       "tableName":  "User",
       "columns":    [ 
         {
-          "id":         12,
           "columnName": "FirstName",
           "data_type":  "Varchar(255)",
           "primaryKey": false,
