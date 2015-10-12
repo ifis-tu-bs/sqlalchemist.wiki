@@ -5,7 +5,9 @@
 | ```columnName```         | ```String```                                             |            |
 | ```data_type```          | ```String```                                             |            |
 | ```primaryKey```         | ```Boolean```                                            |            | 
+| ```foreignKey```         | [```Columns[]```](#user-content-column)                  |            |
 | ```notNull```            | ```Boolean```                                            |            | 
+
 | ```datagenSet```         | ```Number```                                             |            | 
 Example:
 ```json
@@ -16,6 +18,7 @@ Columns:
   "data_type":  "Varchar(255)",
   "primaryKey": false,
   "notNull":    true,
+  "foreignKey"; null,
   "datagenSet": 1
 }
 ```
@@ -25,7 +28,7 @@ Columns:
 |--------------------------|----------------------------------------------------------|------------|
 | ```id```                 | ```Number ```                                            |            |
 | ```tableName```          | ```String```                                             |            |
-| ```columns```            | [```Columns[]```](#user-content-column)                 |            |
+| ```columns```            | [```Columns[]```](#user-content-column)                  |            |
 | ```extension```          | ```String```                                             |            | 
 Example:
 ```json
@@ -40,6 +43,7 @@ TableDefinition:
         "data_type":  "Varchar(255)",
         "primaryKey": false,
         "notNull":    true,
+        "foreignKey:  null,
         "datagenSet": 1
     }
   ],
@@ -111,6 +115,7 @@ TaskSet: {
           "data_type":  "Varchar(255)",
           "primaryKey": false,
           "notNull":    true,
+          "foreignKey:  null,
           "datagenSet": 1
         }
       ],
