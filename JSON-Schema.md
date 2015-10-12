@@ -43,7 +43,7 @@ TableDefinition:
         "data_type":  "Varchar(255)",
         "primaryKey": false,
         "notNull":    true,
-        "foreignKey:  null,
+        "foreignKey":  null,
         "datagenSet": 1
     }
   ],
@@ -115,7 +115,7 @@ TaskSet: {
           "data_type":  "Varchar(255)",
           "primaryKey": false,
           "notNull":    true,
-          "foreignKey:  null,
+          "foreignKey":  null,
           "datagenSet": 1
         }
       ],
