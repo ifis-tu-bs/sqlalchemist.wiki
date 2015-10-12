@@ -1,4 +1,4 @@
-### Column
+### Column.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```columnName```         | ```String```                                             |            |
@@ -19,11 +19,11 @@ Columns:
 }
 ```
 
-### TableDefinition
+### TableDefinition.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```tableName```          | ```String```                                             |            |
-| ```columns```            | [```Columns[]```](#user-content-column)                  |            |
+| ```columns```            | [```ColumnForm[]```](#user-content-columnform)           |            |
 | ```extension```          | ```String```                                             |            | 
 Example:
 ```json
@@ -42,7 +42,7 @@ TableDefinition:
   "extension":  "INSERT INTO User(FirstName) Values ('Kéqz');"
 }
 ```
-### Task
+### Task.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```taskSet```            | ```Number ```                                            |            |
@@ -65,7 +65,7 @@ Task:
 }
 
 ```
-### TaskSet
+### TaskSet.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinition) |            |
