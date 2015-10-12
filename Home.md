@@ -27,17 +27,32 @@ Files:
  - app.js
  - view HomeWork
 
-gesetzte Ziele:
- - Grafiken ins HTML übersetzen 
- - Tutorial bearbeiten
- - Homeworkmode implementieren
- - Soundbug
- - Game-Balancing
- - Maulsystem überarbeiten
- - Doku schreiben
- - TaskScreen überarbeiten
- - altes TP überarbeiten und XML raus
- - AdminTool Bugfixes
- - THE BIG TEST!
- - dynamisches laden der Maps
- - Statements
+Aufgaben:
+- Balancing Carl
+- Task Screen Ronja
+- TaskScreen implementieren Nicole
+- HomeworkMode Fabio, Sören
+- Temaprojekt Parser Fabio
+- TaskInput Maske Fabio
+- TaskSet
+- Hauptmenü Hover Nicole
+- Tutorial Carl, Lofi
+- Lab Menü Hover Nicole
+- Statements überprüfen und schreiben Gabriel
+- Schwierigkeit der Statements
+- Impressum
+- Credits Carl
+- Sprites umbennen
+- TaskFile editieren Review
+- User disablen
+- Password Reset
+- HomeworkMode FE
+- Organisation BIG TEST
+- HTML Grafiken Nicole
+- Spielstände zurücksetzen
+- Lizenz
+- HTTPS-Zertifikat
+- Verifikation E-Mail Adresse/HMS
+- Mailtexte Gabriel
+- TaskFiles üben
+- Data generation
