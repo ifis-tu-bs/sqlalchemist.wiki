@@ -54,6 +54,7 @@ TableDefinition:
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```id```                 | ```Number ```                                            |            |
+| ```taskName```           | ```String```                                             |            |
 | ```taskSet```            | ```Number ```                                            |            |
 | ```relationsFormatted``` | ```String```                                             |            |
 | ```taskText```           | ```String```                                             |            |
@@ -72,6 +73,7 @@ Example:  
 Task:
 {
   "id":                 2,
+  "taskName":           "yeah Namen 1",
   "taskSet":            1,
   "relationsFormatted": "User(FirstName : String)",
   "taskText":           "Find all user",
@@ -91,6 +93,7 @@ Task:
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```id```                 | ```Number```                                             |            |
+| ```taskSetName```        | ```String```                                             |            |
 | ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinition) |            |
 | ```relationsFormatted``` | ```String```                                             |            |
 | ```tasks```              | [```Task```](#user-content-task)                         |            |
@@ -104,6 +107,7 @@ Example:  
 ```json
 TaskSet: { 
   "id":                 1,
+  "taskSetName":        "yeah Namen",
   "tableDefinitions":  [
     {
       "id":         13,
