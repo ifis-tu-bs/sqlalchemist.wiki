@@ -68,9 +68,9 @@ Task:
 ### TaskSet.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
-| ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinition) |            |
+| ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinitionform) |            |
 | ```foreignKeys```        | [```ForeignKey[]```](#user-content-foreignkey)           |            |
-| ```tasks```              | [```Task```](#user-content-task)                         |            |
+| ```tasks```              | [```Task```](#user-content-taskform)                         |            |
 | ```isHomework```         | ```String```                                             |            |
 Example:  
 ```json
