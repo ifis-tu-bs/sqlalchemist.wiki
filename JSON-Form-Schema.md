@@ -75,7 +75,6 @@ Task:
 Example:  
 ```json
 TaskSet: { 
-  "id":                 1,
   "tableDefinitions":  [
     {
       "id":         13,
