@@ -18,12 +18,29 @@ Columns:
   "datagenSet": 1
 }
 ```
+### ForeignKey.Form
+| Name                     | Type                                                     | Description|
+|--------------------------|----------------------------------------------------------|------------|
+| ```sourceTable```        | ```String```                                             |            |
+| ```sourceColumn```       | ```String```                                             |            |
+| ```destinationTable```   | ```String```                                             |            | 
+| ```destinationColumn```  | ```String```                                             |            | 
 
+Example:
+```json
+Columns:
+{
+  "sourceTable":"Profile",
+  "sourceColumn":"user_id",
+  "destinationTable":"User",
+  "destinationColumn":"id"
+}
+```
 ### TableDefinition.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
 | ```tableName```          | ```String```                                             |            |
-| ```columns```            | [```ColumnForm[]```](#user-content-columnform)           |            |
+| ```columns```            | [```Column.Form[]```](#user-content-columnform)          |            |
 | ```extension```          | ```String```                                             |            | 
 Example:
 ```json
@@ -68,9 +85,9 @@ Task:
 ### TaskSet.Form
 | Name                     | Type                                                     | Description|
 |--------------------------|----------------------------------------------------------|------------|
-| ```tableDefinitions```   | [```TableDefinition[]```](#user-content-tabledefinitionform) |            |
-| ```foreignKeys```        | [```ForeignKey[]```](#user-content-foreignkey)           |            |
-| ```tasks```              | [```Task```](#user-content-taskform)                         |            |
+| ```tableDefinitions```   | [```TableDefinition.Form[]```](#user-content-tabledefinitionform) |            |
+| ```foreignKeys```        | [```ForeignKey.Form[]```](#user-content-foreignkeyform)           |            |
+| ```tasks```              | [```Task.Form```](#user-content-taskform)                         |            |
 | ```isHomework```         | ```String```                                             |            |
 Example:  
 ```json
@@ -93,7 +110,8 @@ TaskSet: {
       "extension":  "INSERT INTO User(FirstName) Values ('Kéqz');"
     }
   ],
-  "tasks":              Task[],
+  "foreignKeys":       [], 
+  "tasks":             [],
   "isHomework":         false,
 }
 ```
